@@ -1,0 +1,14 @@
+# Outputs written by the notebooks
+data/*
+!data/weather/
+data/weather/*
+!data/weather/ninja_de_1980_2019.csv.gz
+figures/
+tables/
+
+# Local maintenance
+_export/
+
+__pycache__/
+.ipynb_checkpoints/
+*.html
